@@ -1,0 +1,17 @@
+{
+  "files.exclude": {
+    "**/.DS_Store": true,
+    "**/.next": true,
+    "**/node_modules": true,
+    "**/out": true,
+    // "mathle.org": true,
+    // "mathlegame.com": true
+  },
+  "search.exclude": {
+    "**/.next": true,
+    "**/node_modules": true,
+    "**/out": true,
+    "mathle.org": true,
+    "mathlegame.com": true
+  }
+}

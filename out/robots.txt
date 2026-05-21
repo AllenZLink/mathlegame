@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mathle.org/sitemap.xml

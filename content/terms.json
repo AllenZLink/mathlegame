@@ -1,0 +1,54 @@
+{
+  "meta": {
+    "title": "Terms of Service | Mathle",
+    "description": "Read the terms that apply when you access or use Mathle."
+  },
+  "hero": {
+    "title": "Terms of Service",
+    "description": "These terms explain the basic rules for using Mathle."
+  },
+  "sections": [
+    {
+      "title": "Acceptance of Terms",
+      "body": [
+        "By accessing or using Mathle, you agree to these Terms of Service.",
+        "If you do not agree with these terms, please do not use the website."
+      ]
+    },
+    {
+      "title": "Use of the Website",
+      "body": [
+        "Mathle is provided for personal, educational, and entertainment use.",
+        "You agree not to misuse the website, interfere with its operation, or attempt to access systems or data that are not intended for public use."
+      ]
+    },
+    {
+      "title": "Children and Parental Consent",
+      "body": [
+        "Minors may not use or play Mathle without permission from a parent or legal guardian.",
+        "If you are under the age of majority in your location, you should ask a parent or legal guardian before using the website."
+      ]
+    },
+    {
+      "title": "Intellectual Property",
+      "body": [
+        "The Mathle name, interface, puzzle presentation, text, and related materials are owned by or licensed to Mathle unless otherwise stated.",
+        "You may share your puzzle results, but you may not copy or redistribute substantial parts of the website without permission."
+      ]
+    },
+    {
+      "title": "No Warranty",
+      "body": [
+        "Mathle is provided as is and as available.",
+        "We do not guarantee that the website will be uninterrupted, error-free, or available at all times."
+      ]
+    },
+    {
+      "title": "Changes to These Terms",
+      "body": [
+        "We may update these terms from time to time.",
+        "When changes are made, the updated version will be posted on this page."
+      ]
+    }
+  ]
+}

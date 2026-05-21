@@ -1,0 +1,25 @@
+{
+  "meta": {
+    "title": "Sitemap | Mathle",
+    "description": "A list of public pages available on Mathle."
+  },
+  "hero": {
+    "title": "Sitemap",
+    "description": "Use this page to find the public sections of Mathle."
+  },
+  "sections": [
+    {
+      "title": "Pages",
+      "links": [
+        { "label": "Home", "href": "/" },
+        { "label": "About", "href": "/about" },
+        { "label": "Contact US", "href": "/contact-us" },
+        { "label": "Terms of Service", "href": "/terms-of-service" },
+        { "label": "Privacy Policy", "href": "/privacy/" },
+        { "label": "Change Log", "href": "/changelog/" },
+        { "label": "XML Sitemap", "href": "/sitemap.xml" },
+        { "label": "Robots.txt", "href": "/robots.txt" }
+      ]
+    }
+  ]
+}

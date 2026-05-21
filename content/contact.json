@@ -1,0 +1,33 @@
+{
+  "meta": {
+    "title": "Contact US | Mathle",
+    "description": "Contact the Mathle team with questions, feedback, bug reports, or partnership inquiries."
+  },
+  "hero": {
+    "title": "Contact US",
+    "description": "We welcome feedback from players, educators, puzzle fans, and anyone who wants to help improve Mathle."
+  },
+  "sections": [
+    {
+      "title": "How to Reach Us",
+      "body": [
+        "For questions, feedback, technical issues, or content requests, please contact us by email.",
+        "Email: hello@mathlegame.net"
+      ]
+    },
+    {
+      "title": "What to Include",
+      "body": [
+        "If you are reporting a bug, please include the device, browser, page URL, and a short description of what happened.",
+        "If your message is about privacy or data, please mention Privacy Request in the subject line."
+      ]
+    },
+    {
+      "title": "Response Time",
+      "body": [
+        "We try to review messages as quickly as possible, but response times may vary depending on volume.",
+        "Thank you for helping make Mathle better."
+      ]
+    }
+  ]
+}

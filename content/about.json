@@ -1,0 +1,34 @@
+{
+  "meta": {
+    "title": "About Mathle",
+    "description": "Learn about Mathle, a daily math puzzle game where every guess must be a valid equation."
+  },
+  "hero": {
+    "title": "About Mathle",
+    "description": "Mathle is a daily number puzzle for people who enjoy logic, arithmetic, and word-game style feedback."
+  },
+  "sections": [
+    {
+      "title": "What Is Mathle?",
+      "body": [
+        "Mathle challenges you to find a hidden addition or subtraction equation in five tries.",
+        "Each guess must be a valid equation, and each result helps you narrow down the correct digits and operator."
+      ]
+    },
+    {
+      "title": "How It Works",
+      "body": [
+        "A green tile means the symbol or digit is in the correct position.",
+        "A yellow tile means the symbol or digit appears in the solution but is in the wrong position.",
+        "A gray tile means the symbol or digit does not appear in the solution."
+      ]
+    },
+    {
+      "title": "Why It Exists",
+      "body": [
+        "Mathle was designed to be quick, focused, and satisfying: one small math puzzle each day.",
+        "The goal is to make arithmetic feel playful without turning it into a long lesson or a complicated app."
+      ]
+    }
+  ]
+}

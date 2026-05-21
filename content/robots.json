@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Robots.txt | Mathle",
+    "description": "Robots.txt directives for search engine crawlers on Mathle."
+  },
+  "directives": [
+    "User-agent: *",
+    "Allow: /",
+    "Sitemap: https://www.mathlegame.net/sitemap.xml"
+  ]
+}
